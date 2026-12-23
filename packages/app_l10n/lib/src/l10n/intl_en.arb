@@ -1,0 +1,85 @@
+{
+    "locale_name": "English",
+    "locale": "EN",
+    "app_title": "Gestão Salão",
+    "unknown_error": "Unknown error",
+    "loading": "Loading",
+    "settings": "Settings",
+    "appearance": "Appearance",
+    "theme": "Theme",
+    "system_theme": "System",
+    "light_theme": "Light",
+    "dark_theme": "Dark",
+    "language": "Language",
+    "system_language": "System language",
+    "could_not_load_or_save_settings": "Could not load or save the settings",
+    "explore": "Explore",
+    "appointments": "Appointments",
+    "your_location": "Your location",
+    "find_your_next_salon": "Find your next salon",
+    "search_salons_or_services": "Search salons or services",
+    "all": "All",
+    "hair": "Hair",
+    "barber": "Barber",
+    "nails": "Nails",
+    "makeup": "Makeup",
+    "eyebrows": "Eyebrows",
+    "skin_care": "Skin care",
+    "massage": "Massage",
+    "featured": "Featured",
+    "salons_near_you": "Salons near you",
+    "no_salons_found": "No salons found",
+    "try_another_search_or_category": "Try another search or category",
+    "could_not_load_salons": "Could not load the salons",
+    "try_again": "Try again",
+    "x_km": "{x} km",
+    "@x_km": {
+        "placeholders": {
+            "x": {"type": "String"}
+        }
+    },
+    "open_now": "Open now",
+    "closed": "Closed",
+    "from_x": "From {x}",
+    "@from_x": {
+        "placeholders": {
+            "x": {"type": "String"}
+        }
+    },
+    "services": "Services",
+    "x_min": "{x} min",
+    "@x_min": {
+        "placeholders": {
+            "x": {"type": "int"}
+        }
+    },
+    "book": "Book",
+    "salon_not_found": "Salon not found",
+    "service_not_found": "Service not found",
+    "could_not_load_salon": "Could not load the salon",
+    "book_appointment": "Book appointment",
+    "choose_a_day": "Choose a day",
+    "choose_a_time": "Choose a time",
+    "no_times_available_on_this_day": "No times available on this day",
+    "no_days_available_for_booking": "No days available for booking",
+    "could_not_load_available_times": "Could not load the available times",
+    "could_not_load_booking": "Could not load the booking",
+    "confirm_booking": "Confirm booking",
+    "booking_confirmed": "Booking confirmed!",
+    "your_x_at_y_is_booked_for_z": "Your {x} at {y} is booked for {z}.",
+    "@your_x_at_y_is_booked_for_z": {
+        "placeholders": {
+            "x": {"type": "String"},
+            "y": {"type": "String"},
+            "z": {"type": "String"}
+        }
+    },
+    "see_my_appointments": "See my appointments",
+    "upcoming": "Upcoming",
+    "past": "Past",
+    "scheduled": "Scheduled",
+    "completed": "Completed",
+    "no_appointments_yet": "No appointments yet",
+    "find_a_salon_and_book_your_first_service": "Find a salon and book your first service",
+    "could_not_load_appointments": "Could not load your appointments"
+}

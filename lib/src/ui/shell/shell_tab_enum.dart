@@ -1,0 +1,4 @@
+enum ShellTabEnum {
+  explore,
+  appointments,
+}
