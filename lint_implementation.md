@@ -1,6 +1,6 @@
 # architecture_lints: implementation notes (gestao_salao_client)
 
-Checked against `feature_support_lib` at `8f8b434` on 2026-12-20.
+Checked against `support_lib` at `8f8b434` on 2026-12-20.
 
 ## Result
 
